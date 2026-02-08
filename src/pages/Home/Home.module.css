@@ -1,0 +1,232 @@
+.home {
+  min-height: calc(100vh - 80px);
+  background: #f9fafb;
+  padding: 24px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 24px;
+}
+
+.mainContent {
+  min-width: 0;
+}
+
+.createPost {
+  margin-bottom: 20px;
+}
+
+.createPostContent {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.createPostAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.createPostInput {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 24px;
+  font-size: 15px;
+  background: #f9fafb;
+}
+
+.createPostInput:focus {
+  outline: none;
+  border-color: #667eea;
+  background: white;
+}
+
+.createPostActions {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.posts {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sidebarTitle {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.suggestion {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.suggestionAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.suggestionInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.suggestionInfo strong {
+  font-size: 14px;
+  color: #111827;
+}
+
+.suggestionInfo span {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.trendingCard {
+  margin-top: 0;
+}
+
+.trending {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.trendingItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.trendingItem:last-child {
+  border-bottom: none;
+}
+
+.trendingItem strong {
+  font-size: 15px;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.trendingItem span {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  gap: 20px;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #f3f4f6;
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading p {
+  color: #6b7280;
+  font-size: 16px;
+}
+
+.dark .home {
+  background: #111827;
+}
+
+.dark .createPostInput {
+  background: #374151;
+  border-color: #4b5563;
+  color: #f3f4f6;
+}
+
+.dark .createPostInput:focus {
+  background: #374151;
+}
+
+.dark .sidebarTitle {
+  color: #f3f4f6;
+}
+
+.dark .suggestionInfo strong {
+  color: #f3f4f6;
+}
+
+.dark .trendingItem {
+  border-bottom-color: #374151;
+}
+
+.dark .spinner {
+  border-color: #374151;
+  border-top-color: #667eea;
+}
+
+.dark .loading p {
+  color: #9ca3af;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+    order: -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .createPostActions {
+    flex-wrap: wrap;
+  }
+
+  .createPostActions button {
+    flex: 1 1 auto;
+    min-width: 100px;
+  }
+}
