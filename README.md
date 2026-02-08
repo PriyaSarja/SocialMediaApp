@@ -2,8 +2,6 @@
 
 A fully functional, modern social media dashboard built with React.js featuring real-time updates, responsive design, and dark mode support.
 
-![Project Banner](https://via.placeholder.com/1200x400/667eea/FFFFFF?text=Social+Media+Dashboard)
-
 ## 📋 Project Overview
 
 This project is a comprehensive social media dashboard that demonstrates modern React development practices. It includes user profiles, an interactive post feed, notifications system, and a clean, responsive user interface that works seamlessly across all devices.
@@ -309,19 +307,6 @@ npm run build
 - [x] README documentation
 - [x] .gitignore configured
 
-## 🔮 Future Enhancements
-
-- [ ] User authentication
-- [ ] Real backend API integration
-- [ ] Image upload functionality
-- [ ] Direct messaging feature
-- [ ] Stories feature
-- [ ] Video posts
-- [ ] Advanced search filters
-- [ ] User settings page
-- [ ] Email notifications
-- [ ] PWA support
-
 ## 📚 Resources Used
 
 - [React Documentation](https://react.dev)
@@ -332,21 +317,11 @@ npm run build
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🙏 Acknowledgments
-
-- Thanks to the React team for amazing documentation
-- Inspired by modern social media platforms
-- Built as part of the Developers Arena Month 2 Challenge
-
----
+- GitHub: [@PriyaSarja](https://github.com/PriyaSarja)
 
 **Note**: This is a learning project built to demonstrate React.js skills and modern frontend development practices. All data is mocked and no real user information is stored or processed.
-#   S o c i a l M e d i a  
+#   S o c i a l M e d i a 
+ 
+ 
+#   S o c i a l M e d i a A p p  
  
